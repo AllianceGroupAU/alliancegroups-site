@@ -74,6 +74,7 @@ Checked 12 and 27 November 2026.
 
 - **A 403 from a cloud session proves nothing about Google.** Requests for HTML pages from Claude's cloud machines get Cloudflare's "Just a moment..." challenge, while `.txt` files load. Sending a Googlebot user-agent from such a machine is not a test of Googlebot, which Cloudflare identifies by network address. To find out what Google sees, use Search Console's URL Inspection, "Test live URL".
 - **GitHub Actions is locked by a billing issue on the organisation.** Every job since at least 4 November 2026 fails before running a step, with the annotation "The job was not started because your account is locked due to a billing issue." A red check is not a code failure until billing is fixed.
+- **A KV write can look like it failed.** Reading a key back through the API straight after a write can return the old value for up to about a minute. Re-read after a minute before writing again.
 - **`AGENTS.md`, `README.md` and `BOT_SITE_EDITING.md` used to say `live-site/` was the live source.** Sessions that believed it have merged changes there that never reached the public site.
 
 ## Log
@@ -84,3 +85,5 @@ Checked 12 and 27 November 2026.
 - 2026-11-12: Pull request #72 opened as a clean replacement for #70 (second GA4 property on marketing pages only). "Google tags" section added from its browser test.
 - 2026-11-26: Pull request #70 merged into `main` by the owner's account, intake pages included.
 - 2026-11-27: Read-only pass through the Cloudflare connector: routes, Tag Gateway, and all 65 live pages in KV. Corrected the serving, licence, payment and Google tag sections above. Security settings were read but not recorded, because this repository is public.
+- 2026-11-30: Fixed seven links on six live service pages (bathroom, disposal, kitchen, rental, soil, flood-mould) that pointed to `/contact/`, which does not exist in KV and returned the 404 page. They now point to `/intake/`. Edited directly in KV `SITE`; each original is kept under `backup:20261130-contactfix:<key>`. Verified by reading the keys back: no `/contact/` links remain and each page is otherwise byte-identical to its backup.
+- 2026-11-30: Lead check. The live forms post to FormSubmit (`info@alliancegroups.com.au`, cc the Gmail fallback) and delivery works. All six FormSubmit emails in the 60 days to 30 November were tests or junk (test names, the business's own phone number). No genuine website-form enquiry arrived in that period. Checked in the info@ mailbox through the Gmail connector.
