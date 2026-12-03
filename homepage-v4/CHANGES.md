@@ -62,3 +62,12 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
 ## Pass 5: CLEARED goes full cinematic (3 Dec 2026, 9:30pm)
 - The CLEARED band is now a pinned, scroll-driven sequence about 3.4 screens long. It plays three real job stages full-screen, each slowly pushing in: Contained (sealed doorway), Removed (stripped to the frame) and Signed off (cleared frame). The matching step lights up with a copper progress line, and CLEARED stamps over the finished room at the end. Reduced-motion visitors get a static version.
 - llms.txt: the live file (more complete than ours) is kept, and only "Class B" was removed.
+
+## Pass 6: live + lead tracking (3 Dec 2026, 10pm)
+- Deployed to KV through Wrangler on the owner's Mac. The originals are under `backup:20261203-v4:<key>`.
+- Lead tracking on every v4 page, pushed to the dataLayer (GA4 `G-ERL9GEWR1B` is loaded first-party by the Cloudflare tag gateway):
+  - `generate_lead` when a quote form passes validation and submits (form_id, service, timing, page_path)
+  - `phone_call_click` / `email_click` on tel: and mailto: links
+  - `gtag('config','AW-18006768389')`, so the Google Ads tag is on every v4 page
+- Still to do in the GA4 and Google Ads admin screens: mark `generate_lead` and `phone_call_click` as key events in GA4, then import them into Google Ads as conversions.
+- Shared assets bumped to `?v=20261203b`.

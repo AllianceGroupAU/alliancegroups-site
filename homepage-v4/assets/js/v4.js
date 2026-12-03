@@ -149,6 +149,14 @@ var panelOpen=false;
   }
 })();
 
+/* ---- lead tracking: GA4 events (tag served first-party by the Cloudflare tag gateway) + Google Ads tag ---- */
+window.dataLayer=window.dataLayer||[];
+var gt=function(){window.dataLayer.push(arguments)};
+gt('config','AW-18006768389');
+var track=function(ev,params){try{params=params||{};params.transport_type='beacon';gt('event',ev,params)}catch(e){}};
+D.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;
+  track(a.href.indexOf('tel:')===0?'phone_call_click':'email_click',{link_url:a.getAttribute('href'),page_path:location.pathname})},true);
+
 /* ---- attribution + quote forms ---- */
 var forms=$$('form[data-stepper]');
 (function(){
@@ -200,6 +208,8 @@ var steppers=forms.map(function(f){
     for(var i=0;i<steps.length;i++){if(!validStep(i)){
       e.preventDefault();show(i,false);validStep(i);return}}
     var b=$('.qf-submit',f);if(b){b.classList.add('sending');b.setAttribute('aria-busy','true')}
+    var sv=$('input[name=service]:checked',f),tm=$('input[name=timing]:checked',f);
+    track('generate_lead',{form_id:f.id,service:sv?sv.value:'',timing:tm?tm.value:'',page_path:location.pathname});
   });
   /* photo field */
   var file=$('input[type=file]',f),note=$('[data-file-note]',f),th=$('[data-thumb]',f),up=$('.upload',f),orig=note?note.textContent:'';
