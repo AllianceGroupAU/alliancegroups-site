@@ -39,3 +39,22 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
 - **"Class B" removed** from the header, hero, trust strip, forms, footer, schema, FAQ and llms.txt. It now reads "Licensed · WorkSafe QLD licence 2331898", with "bonded asbestos" where the scope needs saying.
 - **Hero:** dropped "Based in Bray Park" from the top. The kicker is now "Asbestos removal · Testing · 24/7 make-safe", and the line under the buttons is "Covering Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast". Bray Park QLD 4500 stays in the Areas section and footer for Google.
 - **Cinematic hero:** the boxed photo card and its "Class B" plate are gone. The real job flyover footage now runs full-bleed behind the headline: the poster shows instantly, the video fades in after the page loads and slowly settles from a zoom, then pauses when scrolled away. Reduced-motion and data-saver visitors get the still frame. The crest reveal and the CLEARED knockout are unchanged.
+
+## Pass 4: sharper homepage, cinematic motion, 8 inner pages (3 Dec 2026, evening)
+**Homepage**
+- New hero: "Found asbestos? / Don't touch it. / We'll handle it." The sub-line is now "Every job independently inspected and signed off".
+- New proof row under the buttons: 5.0 ★ 8 Google reviews · WorkSafe QLD licence 2331898 · Quotes from photos.
+- Scroll-linked hero: as you scroll, the copy lifts and fades while the footage pushes in.
+- Section headings rise out of a mask, and job photos wipe in as they enter the screen. All of it is off under reduced-motion.
+- The CLEARED band now shows a stripped-out room (real job) behind the knockout, with a slow push-in, so the hero video isn't repeated.
+- The closing section headline is now "Send us a photo. Get a written quote. No call centre." so it doesn't repeat the hero.
+
+**New inner pages** (same URLs as live; titles and descriptions kept; content carried over from the live pages)
+- /asbestos-removal-brisbane/, /asbestos-testing-inspection-brisbane/, /emergency-hazmat-response/, /mould-remediation/, /about/, /service-areas/, /answers/, /intake/
+- Each page has: a full-bleed real-job photo hero with the same cinematic motion and a breadcrumb; sections laid out from the live content (job photos, steps, services, areas); the FAQ (visible and in schema); and the same 5-step quote form as the homepage, with `landing_page` set to that page.
+- Schema per page: WebPage/AboutPage/CollectionPage/ContactPage, BreadcrumbList, Service (service pages) and FAQPage, all linked to the homepage's `#business` entity.
+- "Class B", "owner-operated" and the owner's name are removed. The licence is stated as WorkSafe QLD 2331898 (bonded asbestos; friable work by licensed partners).
+- /intake/ shows the form straight after the hero. `?urgency=emergency` pre-selects "Emergency / storm damage" and "Emergency, now"; `?service=removal|testing|mould|meter|compliance` pre-selects the service.
+- Shared files: `assets/css/v4.css` (the homepage stylesheet), `assets/css/v4-pages.css` and `assets/js/v4.js` (the homepage script). The homepage itself stays self-contained.
+- Inner pages reuse images already on the live site (`/assets/jobs/`, `/assets/nd/img/`). Copies are included here for the preview, and they don't need uploading again.
+- Generator: `tools/v4-pages/` in the repo (`build_pages.py`, `content.py`, `pages.css`). Edit `content.py`, then run `python3 build_pages.py <build dir>`.
