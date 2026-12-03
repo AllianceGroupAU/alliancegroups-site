@@ -33,3 +33,9 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
 - **Schema graph:** LocalBusiness (+ alternateName "Alliance Group", description, knowsAbout, an OfferCatalog of 5 services including meter boards), WebSite and WebPage, all linked by @id.
 - **New `llms.txt`** at the site root: a plain-facts summary for AI tools. It's cheap and optional, and there's no guarantee any engine reads it.
 - Checked: no JS errors, no overflow at 1440/390, service links correct, quote panel opens from the services, FAQ search returns "1 of 8" for "licence", and the no-JS render shows the service content.
+
+## Pass 3 — Liam's feedback (3 Dec 2026, 5:30pm)
+- **Liam's name removed** everywhere except the verbatim Google reviews. "Call Liam" → "Call 0403 126 276" / "Call now" across the buttons, forms, FAQ, finder, services, thank-you, mobile bar and meta description.
+- **"Class B" removed** from the header, hero, trust strip, forms, footer, schema, FAQ and llms.txt. It now reads "Licensed · WorkSafe QLD licence 2331898", with "bonded asbestos" where the scope needs saying.
+- **Hero:** dropped "Based in Bray Park" from the top. The kicker is now "Asbestos removal · Testing · 24/7 make-safe", and the line under the buttons is "Covering Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast". Bray Park QLD 4500 stays in the Areas section and footer for Google.
+- **Cinematic hero:** the boxed photo card and its "Class B" plate are gone. The real job flyover footage now runs full-bleed behind the headline: the poster shows instantly, the video fades in after the page loads and slowly settles from a zoom, then pauses when scrolled away. Reduced-motion and data-saver visitors get the still frame. The crest reveal and the CLEARED knockout are unchanged.

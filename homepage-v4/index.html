@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Asbestos Removal Brisbane &amp; Moreton Bay | Alliance Building &amp; Hazmat Group</title>
-<meta name="description" content="Class B licensed asbestos removal, testing and 24/7 make-safe. Based in Bray Park QLD 4500: Brisbane northside and Moreton Bay first, plus Greater Brisbane and the Sunshine Coast. Call Liam on 0403 126 276.">
+<meta name="description" content="Licensed asbestos removal, testing and 24/7 make-safe. Based in Bray Park QLD 4500: Brisbane northside and Moreton Bay first, plus Greater Brisbane and the Sunshine Coast. Call 0403 126 276.">
 <meta name="theme-color" content="#06121c">
 <link rel="icon" href="assets/img/logo-full-copper.png">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Alliance Building &amp; Hazmat Group">
 <meta property="og:url" content="https://alliancegroups.com.au/">
 <meta property="og:title" content="Asbestos, handled properly | Alliance Building &amp; Hazmat Group">
-<meta property="og:description" content="Class B licensed asbestos removal, testing and 24/7 make-safe. Bray Park QLD 4500, covering Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast.">
+<meta property="og:description" content="Licensed asbestos removal, testing and 24/7 make-safe. Bray Park QLD 4500, covering Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast.">
 <meta property="og:image" content="https://alliancegroups.com.au/assets/img/hero-card-1000.webp">
 <meta property="og:image:width" content="1000">
 <meta property="og:image:height" content="800">
@@ -23,8 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/ibarra-real-nova-normal-400700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/ibm-plex-sans-condensed-normal-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/hero-card-1000.avif" as="image" type="image/avif" media="(min-width:821px)" fetchpriority="high">
-<link rel="preload" href="assets/img/hero-card-m-640.avif" as="image" type="image/avif" media="(max-width:820px)" fetchpriority="high">
+<link rel="preload" href="assets/img/hero-flyover-poster-1280.avif" as="image" type="image/avif" fetchpriority="high">
 <script>(function(d){var h=d.documentElement;h.className+=' js';try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('alVeil')&&!/[?&]sent=1/.test(location.search)){h.className+=' veil-on'}}catch(e){}})(document);</script>
 <style>
 @font-face{font-family:"Ibarra Real Nova";src:url(assets/fonts/ibarra-real-nova-normal-400700-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
@@ -125,7 +124,7 @@ html.motion [data-in].in{opacity:1;transform:none}
 /* HERO */
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(72px + clamp(24px,4vh,48px)) var(--px) clamp(28px,5vh,56px);overflow:hidden;background:var(--void)}
 .hero-bg{position:absolute;inset:0;background:radial-gradient(40vw 40vw at 82% 38%,rgba(237,113,60,.2),transparent 62%),radial-gradient(50vw 40vw at 8% 100%,rgba(16,66,98,.85),transparent 70%),url(assets/img/contours.svg) center/130vmax no-repeat;opacity:.95}
-.hero-grid{position:relative;z-index:2;width:100%;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,4.4vw,80px);align-items:center}
+.hero-grid{position:relative;z-index:2;width:100%;max-width:1440px;margin:0 auto;display:grid;grid-template-columns:minmax(0,760px);gap:clamp(32px,4.4vw,80px);align-items:center}
 .hero-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
 .hero-copy h1{font-size:clamp(52px,min(6.6vw,10.2vh),112px);line-height:.92;font-weight:600;margin:10px 0 16px}
 .hero-copy h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
@@ -149,6 +148,16 @@ html.veil-on .hero-copy h1 .ln>span{animation-delay:calc(var(--d,0s) + 1.5s)}
 .fopt[aria-checked="true"]{background:var(--copper);border-color:var(--copper);color:var(--obsidian)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .hero-where{margin-top:16px;font-size:14.5px;color:var(--sage);max-width:52ch}
+.hero-film{position:absolute;inset:0;z-index:0;overflow:hidden}
+.hero-film picture,.hero-film img,.hero-film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero-film video{opacity:0;transition:opacity 1.2s var(--ease)}
+.hero-film video.on{opacity:1}
+html.motion .hero-film picture,html.motion .hero-film video{animation:filmIn 2.4s var(--ease) both}
+@keyframes filmIn{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero-bg{z-index:1}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,18,28,.96) 0%,rgba(6,18,28,.86) 38%,rgba(6,18,28,.35) 72%,rgba(6,18,28,.15) 100%),linear-gradient(0deg,rgba(6,18,28,.9) 0%,transparent 30%)}
+.hero-film-cap{position:absolute;z-index:3;right:var(--px);bottom:72px;display:flex;gap:10px;align-items:center;margin:0;padding:8px 14px;border-radius:999px;background:rgba(6,18,28,.78);font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--bone)}
+.hero-film-cap i{width:7px;height:7px;border-radius:50%;background:var(--copper);box-shadow:0 0 10px var(--copper)}
 .hero-photo{position:relative;margin:0;aspect-ratio:5/4;border-radius:var(--r);overflow:hidden;border:1px solid rgba(237,113,60,.45);box-shadow:0 40px 90px -36px rgba(0,0,0,.8);background:var(--s1);transform-style:preserve-3d}
 .hp-stack{position:absolute;inset:0}
 .hp-stack>.hp,.hp-stack>picture.hp{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .35s var(--ease)}
@@ -486,6 +495,8 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
   .hero-photo{aspect-ratio:4/3;order:2}
   .hero-where{font-size:13.5px}
   .scroll-cue{display:none}
+  .hero::after{background:linear-gradient(0deg,rgba(6,18,28,.97) 0%,rgba(6,18,28,.86) 55%,rgba(6,18,28,.55) 100%)}
+  .hero-film-cap{display:none}
   .cta-row .btn-g{display:none}
   .cta-row .btn-p{flex:1}
   .seal{width:92px;top:calc(var(--sec) - 6px)}
@@ -535,8 +546,8 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
 }
 
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How can I tell if a material contains asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Appearance or age alone cannot confirm asbestos. Avoid cutting, drilling, sanding or disturbing suspect material. Have a suitable sample assessed through an accredited laboratory if identification is required."}}, {"@type": "Question", "name": "Are you licensed to remove asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Alliance Building & Hazmat Group holds WorkSafe QLD Class B asbestos removal licence 2331898, which covers non-friable (bonded) asbestos such as fibro sheeting, eaves, roofs and meter boards. Friable asbestos is removed by Class A licensed partners. ABN 52 359 709 869."}}, {"@type": "Question", "name": "Do you handle friable and non-friable asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We handle bonded asbestos jobs from first inspection to completion paperwork, and arrange friable asbestos removal through licensed partners. The method, notifications and the final inspection depend on the material and the site."}}, {"@type": "Question", "name": "How much does asbestos removal cost?", "acceptedAnswer": {"@type": "Answer", "text": "Costs depend on the material, how much there is, access, containment, disposal and the final inspection. We tell you if an inspection is needed and confirm any fees before we start."}}, {"@type": "Question", "name": "Can people stay in the property during removal?", "acceptedAnswer": {"@type": "Answer", "text": "Occupants must stay out of the asbestos removal work area. Whether other areas may remain occupied is determined by the risk assessment and the required separation and safety controls."}}, {"@type": "Question", "name": "Can you remove an asbestos meter board?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your electrician isolates the power, we remove the board and clean up the area, an independent assessor checks it, and your electrician fits the new board, usually in one visit. Send a photo of the board and your suburb for a quote."}}, {"@type": "Question", "name": "Do you organise the completion paperwork?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We organise the independent final inspection. After licensed removal, an independent licensed asbestos assessor (or, for some bonded asbestos work, an independent competent person) inspects the area and issues the completion paperwork before it is reoccupied."}}, {"@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "Brisbane northside and the City of Moreton Bay come first, and we're based in Bray Park QLD 4500. We also work across Greater Brisbane, including the southside, and the Sunshine Coast. Call 0403 126 276 to check your suburb."}}], "@id": "https://alliancegroups.com.au/#faq"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["LocalBusiness", "HomeAndConstructionBusiness"], "@id": "https://alliancegroups.com.au/#business", "name": "Alliance Building & Hazmat Group", "url": "https://alliancegroups.com.au/", "telephone": "+61403126276", "email": "info@alliancegroups.com.au", "taxID": "52 359 709 869", "address": {"@type": "PostalAddress", "addressLocality": "Bray Park", "addressRegion": "QLD", "postalCode": "4500", "addressCountry": "AU"}, "geo": {"@type": "GeoCoordinates", "latitude": -27.2798554, "longitude": 152.9845295}, "hasMap": "https://maps.google.com/?cid=6383732126369603896", "sameAs": ["https://maps.google.com/?cid=6383732126369603896", "https://www.homedone.com.au/moreton-bay/asbestos-removal/alliance-building-and-hazmat-group-bray-park", "https://www.localsearch.com.au/profile/alliance-building-and-hazmat-group/cmccyu3ys008908jug73r4605", "https://asbestoslist.com/businesses/alliance-building-hazmat-group", "https://calso.com.au/directory/qld/brisbane/asbestos-removal/alliance-building-hazmat-group-bray-park-1a9c0c9", "https://www.purelocal.com.au/alliance-building-hazmat-group"], "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Class B asbestos removal licence", "credentialCategory": "licence", "identifier": "2331898"}, "logo": "https://alliancegroups.com.au/assets/img/logo-full-copper.png", "image": "https://alliancegroups.com.au/assets/img/hero-card-1000.webp", "alternateName": "Alliance Group", "description": "Class B licensed asbestos removal, testing, 24/7 emergency make-safe and mould remediation, based in Bray Park QLD 4500 and serving Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast.", "knowsAbout": ["Asbestos removal", "Asbestos testing", "Asbestos meter board removal", "Emergency make-safe", "Mould remediation", "Asbestos registers"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos removal", "description": "Non-friable asbestos removal: fibro walls, eaves, roofs, bathrooms and meter boards, with an independent final inspection and completion paperwork.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/asbestos-removal-brisbane/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos testing and inspection", "description": "Samples sent to an accredited laboratory, with a clear result and what it means for the job.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/asbestos-testing-inspection-brisbane/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos meter board removal", "description": "Removal of asbestos meter boards working with the electrician, followed by an independent check.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}]}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "24/7 emergency make-safe", "description": "Making storm, fire or impact damaged sites with disturbed materials safe, any time.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/emergency-hazmat-response/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mould remediation and compliance", "description": "Mould remediation, asbestos registers and compliance documents for landlords, strata and owners.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/mould-remediation/"}}]}}, {"@type": "WebSite", "@id": "https://alliancegroups.com.au/#website", "url": "https://alliancegroups.com.au/", "name": "Alliance Building & Hazmat Group", "publisher": {"@id": "https://alliancegroups.com.au/#business"}, "inLanguage": "en-AU"}, {"@type": "WebPage", "@id": "https://alliancegroups.com.au/#webpage", "url": "https://alliancegroups.com.au/", "name": "Asbestos Removal Brisbane & Moreton Bay | Alliance Building & Hazmat Group", "isPartOf": {"@id": "https://alliancegroups.com.au/#website"}, "about": {"@id": "https://alliancegroups.com.au/#business"}, "mainEntity": {"@id": "https://alliancegroups.com.au/#faq"}, "inLanguage": "en-AU", "dateModified": "2026-12-03"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How can I tell if a material contains asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Appearance or age alone cannot confirm asbestos. Avoid cutting, drilling, sanding or disturbing suspect material. Have a suitable sample assessed through an accredited laboratory if identification is required."}}, {"@type": "Question", "name": "Are you licensed to remove asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Alliance Building & Hazmat Group holds WorkSafe QLD asbestos removal licence 2331898 for bonded (non-friable) asbestos such as fibro sheeting, eaves, roofs and meter boards. Friable asbestos is removed by licensed partners. ABN 52 359 709 869."}}, {"@type": "Question", "name": "Do you handle friable and non-friable asbestos?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We handle bonded asbestos jobs from first inspection to completion paperwork, and arrange friable asbestos removal through licensed partners. The method, notifications and the final inspection depend on the material and the site."}}, {"@type": "Question", "name": "How much does asbestos removal cost?", "acceptedAnswer": {"@type": "Answer", "text": "Costs depend on the material, how much there is, access, containment, disposal and the final inspection. We tell you if an inspection is needed and confirm any fees before we start."}}, {"@type": "Question", "name": "Can people stay in the property during removal?", "acceptedAnswer": {"@type": "Answer", "text": "Occupants must stay out of the asbestos removal work area. Whether other areas may remain occupied is determined by the risk assessment and the required separation and safety controls."}}, {"@type": "Question", "name": "Can you remove an asbestos meter board?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your electrician isolates the power, we remove the board and clean up the area, an independent assessor checks it, and your electrician fits the new board, usually in one visit. Send a photo of the board and your suburb for a quote."}}, {"@type": "Question", "name": "Do you organise the completion paperwork?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We organise the independent final inspection. After licensed removal, an independent licensed asbestos assessor (or, for some bonded asbestos work, an independent competent person) inspects the area and issues the completion paperwork before it is reoccupied."}}, {"@type": "Question", "name": "Which areas do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "Brisbane northside and the City of Moreton Bay come first, and we're based in Bray Park QLD 4500. We also work across Greater Brisbane, including the southside, and the Sunshine Coast. Call 0403 126 276 to check your suburb."}}], "@id": "https://alliancegroups.com.au/#faq"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["LocalBusiness", "HomeAndConstructionBusiness"], "@id": "https://alliancegroups.com.au/#business", "name": "Alliance Building & Hazmat Group", "url": "https://alliancegroups.com.au/", "telephone": "+61403126276", "email": "info@alliancegroups.com.au", "taxID": "52 359 709 869", "address": {"@type": "PostalAddress", "addressLocality": "Bray Park", "addressRegion": "QLD", "postalCode": "4500", "addressCountry": "AU"}, "geo": {"@type": "GeoCoordinates", "latitude": -27.2798554, "longitude": 152.9845295}, "hasMap": "https://maps.google.com/?cid=6383732126369603896", "sameAs": ["https://maps.google.com/?cid=6383732126369603896", "https://www.homedone.com.au/moreton-bay/asbestos-removal/alliance-building-and-hazmat-group-bray-park", "https://www.localsearch.com.au/profile/alliance-building-and-hazmat-group/cmccyu3ys008908jug73r4605", "https://asbestoslist.com/businesses/alliance-building-hazmat-group", "https://calso.com.au/directory/qld/brisbane/asbestos-removal/alliance-building-hazmat-group-bray-park-1a9c0c9", "https://www.purelocal.com.au/alliance-building-hazmat-group"], "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Asbestos removal licence (bonded asbestos)", "credentialCategory": "licence", "identifier": "2331898"}, "logo": "https://alliancegroups.com.au/assets/img/logo-full-copper.png", "image": "https://alliancegroups.com.au/assets/img/hero-card-1000.webp", "alternateName": "Alliance Group", "description": "Licensed asbestos removal, testing, 24/7 emergency make-safe and mould remediation, based in Bray Park QLD 4500 and serving Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast.", "knowsAbout": ["Asbestos removal", "Asbestos testing", "Asbestos meter board removal", "Emergency make-safe", "Mould remediation", "Asbestos registers"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos removal", "description": "Non-friable asbestos removal: fibro walls, eaves, roofs, bathrooms and meter boards, with an independent final inspection and completion paperwork.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/asbestos-removal-brisbane/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos testing and inspection", "description": "Samples sent to an accredited laboratory, with a clear result and what it means for the job.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/asbestos-testing-inspection-brisbane/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Asbestos meter board removal", "description": "Removal of asbestos meter boards working with the electrician, followed by an independent check.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}]}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "24/7 emergency make-safe", "description": "Making storm, fire or impact damaged sites with disturbed materials safe, any time.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/emergency-hazmat-response/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mould remediation and compliance", "description": "Mould remediation, asbestos registers and compliance documents for landlords, strata and owners.", "provider": {"@id": "https://alliancegroups.com.au/#business"}, "areaServed": [{"@type": "City", "name": "Brisbane"}, {"@type": "AdministrativeArea", "name": "City of Moreton Bay"}, {"@type": "AdministrativeArea", "name": "Sunshine Coast"}], "url": "https://alliancegroups.com.au/mould-remediation/"}}]}}, {"@type": "WebSite", "@id": "https://alliancegroups.com.au/#website", "url": "https://alliancegroups.com.au/", "name": "Alliance Building & Hazmat Group", "publisher": {"@id": "https://alliancegroups.com.au/#business"}, "inLanguage": "en-AU"}, {"@type": "WebPage", "@id": "https://alliancegroups.com.au/#webpage", "url": "https://alliancegroups.com.au/", "name": "Asbestos Removal Brisbane & Moreton Bay | Alliance Building & Hazmat Group", "isPartOf": {"@id": "https://alliancegroups.com.au/#website"}, "about": {"@id": "https://alliancegroups.com.au/#business"}, "mainEntity": {"@id": "https://alliancegroups.com.au/#faq"}, "inLanguage": "en-AU", "dateModified": "2026-12-03"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -550,7 +561,7 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
       <img class="brand-logo" src="assets/img/logo-full-copper.png" alt="Alliance Group. Structure. Safety. Standards." width="461" height="437">
     </a>
     <span class="mast-rule" aria-hidden="true"></span>
-    <span class="mast-inscrip mono">WorkSafe QLD 2331898 · Class B</span>
+    <span class="mast-inscrip mono">WorkSafe QLD licence 2331898</span>
     <nav class="nav" aria-label="Primary">
       <a href="https://alliancegroups.com.au/services/">Services</a>
       <a href="https://alliancegroups.com.au/service-areas/">Areas</a>
@@ -559,17 +570,24 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
     </nav>
     <a class="hcall" href="tel:+61403126276"><span class="mono">24/7</span>0403 126 276</a>
     <a class="btn btn-p btn-sm mag" href="#quote" data-open-quote>Get a free quote</a>
-    <a class="mcall" href="tel:+61403126276" aria-label="Call Liam 0403 126 276"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="mcall" href="tel:+61403126276" aria-label="Call 0403 126 276"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </header>
 
 <main id="main">
 <!-- HERO: user-driven finder -->
 <section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="hero-film" aria-hidden="true">
+    <picture><source srcset="assets/img/hero-flyover-poster-1280.avif" type="image/avif"><img class="hf-poster" src="assets/img/hero-flyover-poster-1280.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
+    <video id="heroFilm" muted playsinline loop preload="none" tabindex="-1">
+      <source data-src="assets/video/hero-flyover-m.mp4" media="(max-width:820px)" type="video/mp4">
+      <source data-src="assets/video/hero-flyover-720.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-grid">
     <div class="hero-copy" id="heroCopy">
-      <span class="mono kick">Class B licensed · Based in <span style="white-space:nowrap">Bray Park QLD 4500</span></span>
+      <span class="mono kick">Asbestos removal · Testing · <span style="white-space:nowrap">24/7 make-safe</span></span>
       <h1 id="hero-h"><span class="ln"><span>Asbestos,</span></span><span class="ln"><span><em>handled</em></span></span><span class="ln"><span>properly.</span></span></h1>
       <div class="hero-out" aria-live="polite">
         <p class="sub" id="heroSub">Licensed removal, testing and 24/7 make-safe, finished with an independent inspection and the paperwork in your hands.</p>
@@ -589,28 +607,12 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
       </div>
       <div class="cta-row">
         <a class="btn btn-p mag" href="#quote" data-open-quote id="heroCta">Get a free quote <span class="btn-arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn-g mag" href="tel:+61403126276">Call Liam 0403 126 276</a>
+        <a class="btn btn-g mag" href="tel:+61403126276">Call 0403 126 276</a>
       </div>
-      <p class="hero-where">Based in Bray Park QLD 4500. Brisbane northside and Moreton Bay first, plus Greater Brisbane and the Sunshine Coast.</p>
+      <p class="hero-where">Covering Brisbane northside, Moreton Bay, Greater Brisbane and the Sunshine Coast.</p>
     </div>
-    <figure class="hero-photo tilt" id="heroPhoto">
-      <div class="hp-stack">
-        <picture class="hp on" data-job="default">
-          <source media="(max-width:820px)" srcset="assets/img/hero-card-m-640.avif" type="image/avif">
-          <source media="(max-width:820px)" srcset="assets/img/hero-card-m-640.webp" type="image/webp">
-          <source srcset="assets/img/hero-card-1000.avif" type="image/avif">
-          <img src="assets/img/hero-card-1000.webp" alt="Scaffold up on a Queenslander for eave and fascia work" width="1000" height="800" fetchpriority="high" decoding="async">
-        </picture>
-        <picture class="hp" data-job="bathroom" data-b="assets/img/hp-bathroom-750"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Bathroom with a glass shower screen and vanity" width="750" height="600" decoding="async"></picture>
-        <picture class="hp" data-job="roof" data-b="assets/img/hp-roof-750"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Roof sheeting and gutter edge, weathered and stained" width="750" height="600" decoding="async"></picture>
-        <picture class="hp" data-job="flooring" data-b="assets/img/hp-flooring-750"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Living room with a timber-look vinyl plank floor" width="750" height="600" decoding="async"></picture>
-        <picture class="hp" data-job="emergency" data-b="assets/img/hp-emergency-900"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Dust hazard tape and a skip bin at a job site" width="900" height="720" decoding="async"></picture>
-        <picture class="hp" data-job="notsure" data-b="assets/img/hp-notsure-900"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Porch taped off with dust hazard tape before work starts" width="900" height="720" decoding="async"></picture>
-      </div>
-      <figcaption class="hp-cap"><i aria-hidden="true"></i><span id="heroCap">Real job · Eaves &amp; fascia, Queenslander</span></figcaption>
-      <div class="hp-plate" aria-hidden="true"><span class="mono">WorkSafe QLD 2331898</span><b>Class B</b></div>
-    </figure>
   </div>
+  <p class="hero-film-cap mono"><i aria-hidden="true"></i><span id="heroCap">Real job · Eaves &amp; fascia, Queenslander</span></p>
   <div class="scroll-cue mono" aria-hidden="true"><i></i>Scroll</div>
 </section>
 
@@ -624,7 +626,7 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
   <div class="vshade"></div>
   <div class="knock" aria-hidden="true"><span id="knockWord">CLEARED</span></div>
   <div class="cleared-cap wrap">
-    <span class="mono kick">Bray Park QLD 4500 · Brisbane · Moreton Bay</span>
+    <span class="mono kick">Brisbane · Moreton Bay · Sunshine Coast</span>
     <h2>Contained. Removed. <span>Signed&nbsp;off.</span></h2>
     <p>Every job ends with an independent final inspection and the completion paperwork in your hands.</p>
   </div>
@@ -643,12 +645,12 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
         <circle cx="100" cy="100" r="92" stroke="#ed713c" stroke-width=".6" stroke-opacity=".85"/>
         <circle cx="100" cy="100" r="70" stroke="#ed713c" stroke-width=".6" stroke-opacity=".7"/>
         <defs><path id="seal-arc" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
-        <text fill="#ed713c" font-size="8.2" letter-spacing="2.4" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600"><textPath href="#seal-arc">WORKSAFE QLD  2331898  ·  CLASS B  ·  BRAY PARK  ·  24/7  ·  </textPath></text>
+        <text fill="#ed713c" font-size="8.2" letter-spacing="2.4" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600"><textPath href="#seal-arc">WORKSAFE QLD  2331898  ·  LICENSED  ·  BRAY PARK  ·  24/7  ·  </textPath></text>
         <image href="assets/img/crest.svg" x="58" y="62" width="84" height="66"/>
       </svg>
     </div>
     <div class="trust" data-in>
-      <div><span class="mono">WorkSafe QLD</span><strong>2331898</strong><small>Class B asbestos removal licence. Friable work goes to licensed partners.</small></div>
+      <div><span class="mono">WorkSafe QLD</span><strong>2331898</strong><small>Asbestos removal licence for bonded asbestos. Friable work goes to licensed partners.</small></div>
       <div><span class="mono">ABN</span><strong>52 359 709 869</strong><small>Registered Australian business</small></div>
       <div><span class="mono">Testing</span><strong>NATA lab</strong><small>Accredited lab analysis</small></div>
       <div><span class="mono">Make-safe</span><strong>24/7</strong><small>Emergency line, any day: <a href="tel:+61403126276">0403 126 276</a></small></div>
@@ -732,11 +734,11 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
     <div class="svc" role="tablist" aria-label="Services" data-in>
       <button type="button" class="card tilt on" role="tab" aria-selected="true" aria-controls="svcDetail" id="svc-t0" data-svc="0"><img class="crest-mini" src="assets/img/crest.svg" alt="" aria-hidden="true" width="32" height="25"><span class="ci"><img loading="lazy" decoding="async" src="assets/img/hero-roofstrip-960.webp" alt="" width="960" height="540"></span><span class="cb"><span class="num">01</span><h3>Asbestos removal</h3><span class="cp">Fibro walls, eaves, roofs, bathrooms and meter boards. Contained, wrapped and disposed of legally.</span><span class="go">Details <i aria-hidden="true">+</i></span></span></button>
       <button type="button" class="card tilt" role="tab" aria-selected="false" aria-controls="svcDetail" id="svc-t1" data-svc="1" tabindex="-1"><img class="crest-mini" src="assets/img/crest.svg" alt="" aria-hidden="true" width="32" height="25"><span class="ci"><picture><source srcset="assets/img/strip-cavity-600.avif" type="image/avif"><source srcset="assets/img/strip-cavity-600.webp" type="image/webp"><img loading="lazy" decoding="async" src="assets/img/strip-cavity-600.jpg" alt="" width="600" height="800"></picture></span><span class="cb"><span class="num">02</span><h3>Testing &amp; inspection</h3><span class="cp">Not sure what it is? We sample it and an accredited lab gives you a straight answer.</span><span class="go">Details <i aria-hidden="true">+</i></span></span></button>
-      <button type="button" class="card tilt" role="tab" aria-selected="false" aria-controls="svcDetail" id="svc-t2" data-svc="2" tabindex="-1"><img class="crest-mini" src="assets/img/crest.svg" alt="" aria-hidden="true" width="32" height="25"><span class="ci"><img loading="lazy" decoding="async" src="assets/img/site-danger-tape-1050.webp" alt="" width="900" height="1200"></span><span class="cb"><span class="num">03 · 24/7</span><h3>Emergency make-safe</h3><span class="cp">Storm, fire or impact damage and broken sheeting. Call Liam any time on 0403 126 276.</span><span class="go">Details <i aria-hidden="true">+</i></span></span></button>
+      <button type="button" class="card tilt" role="tab" aria-selected="false" aria-controls="svcDetail" id="svc-t2" data-svc="2" tabindex="-1"><img class="crest-mini" src="assets/img/crest.svg" alt="" aria-hidden="true" width="32" height="25"><span class="ci"><img loading="lazy" decoding="async" src="assets/img/site-danger-tape-1050.webp" alt="" width="900" height="1200"></span><span class="cb"><span class="num">03 · 24/7</span><h3>Emergency make-safe</h3><span class="cp">Storm, fire or impact damage and broken sheeting. Call any time on 0403 126 276.</span><span class="go">Details <i aria-hidden="true">+</i></span></span></button>
       <button type="button" class="card tilt" role="tab" aria-selected="false" aria-controls="svcDetail" id="svc-t3" data-svc="3" tabindex="-1"><img class="crest-mini" src="assets/img/crest.svg" alt="" aria-hidden="true" width="32" height="25"><span class="ci"><img loading="lazy" decoding="async" src="assets/img/site-fans-1200.webp" alt="" width="1100" height="731"></span><span class="cb"><span class="num">04</span><h3>Mould &amp; compliance</h3><span class="cp">Mould remediation, asbestos registers and the paperwork landlords and strata need.</span><span class="go">Details <i aria-hidden="true">+</i></span></span></button>
     </div>
     <div class="svc-detail" id="svcDetail" role="tabpanel" aria-live="polite" data-in>
-      <div class="sd-in" id="svcBody"><div><h3>Asbestos removal</h3><p class="sd-lede">Fibro walls, eaves, roofs, bathrooms and meter boards, taken out by a licensed crew and signed off.</p><div class="sd-act"><a class="btn btn-p btn-sm" href="#quote">Get a free quote</a><a class="btn btn-g btn-sm" href="tel:+61403126276">Call Liam 0403 126 276</a></div><a class="sd-more" href="https://alliancegroups.com.au/asbestos-removal-brisbane/">More about asbestos removal</a></div><ul class="sd-list"><li><span>The area is sealed and signed before any work starts.</span></li><li><span>Material is wetted, wrapped and removed by the licensed crew.</span></li><li><span>Legal disposal, then an independent final inspection and the completion paperwork.</span></li><li><span>Friable asbestos is handed to licensed partners.</span></li></ul></div>
+      <div class="sd-in" id="svcBody"><div><h3>Asbestos removal</h3><p class="sd-lede">Fibro walls, eaves, roofs, bathrooms and meter boards, taken out by a licensed crew and signed off.</p><div class="sd-act"><a class="btn btn-p btn-sm" href="#quote">Get a free quote</a><a class="btn btn-g btn-sm" href="tel:+61403126276">Call 0403 126 276</a></div><a class="sd-more" href="https://alliancegroups.com.au/asbestos-removal-brisbane/">More about asbestos removal</a></div><ul class="sd-list"><li><span>The area is sealed and signed before any work starts.</span></li><li><span>Material is wetted, wrapped and removed by the licensed crew.</span></li><li><span>Legal disposal, then an independent final inspection and the completion paperwork.</span></li><li><span>Friable asbestos is handed to licensed partners.</span></li></ul></div>
     </div>
   </div>
 </section>
@@ -807,7 +809,7 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
           </div>
           <div class="gm-panel" role="tabpanel" id="gmp2" aria-labelledby="gmt2" hidden>
             <dl class="gmap-facts"><div><dt>Phone</dt><dd><a href="tel:+61403126276">0403 126 276</a></dd></div><div><dt>Hours</dt><dd>Open 24 hours</dd></div></dl>
-            <a class="btn btn-p mag" href="tel:+61403126276">Call Liam 0403 126 276</a>
+            <a class="btn btn-p mag" href="tel:+61403126276">Call 0403 126 276</a>
           </div>
         </div>
       </aside>
@@ -831,7 +833,7 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
       </div>
       <div class="faq-list" data-in>
 <details open><summary>How can I tell if a material contains asbestos?<i aria-hidden="true"></i></summary><div class="ans"><p>Appearance or age alone cannot confirm asbestos. Avoid cutting, drilling, sanding or disturbing suspect material. Have a suitable sample assessed through an accredited laboratory if identification is required.</p></div></details>
-<details><summary>Are you licensed to remove asbestos?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Alliance Building &amp; Hazmat Group holds WorkSafe QLD Class B asbestos removal licence 2331898, which covers non-friable (bonded) asbestos such as fibro sheeting, eaves, roofs and meter boards. Friable asbestos is removed by Class A licensed partners. ABN 52 359 709 869.</p></div></details>
+<details><summary>Are you licensed to remove asbestos?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Alliance Building &amp; Hazmat Group holds WorkSafe QLD asbestos removal licence 2331898 for bonded (non-friable) asbestos such as fibro sheeting, eaves, roofs and meter boards. Friable asbestos is removed by licensed partners. ABN 52 359 709 869.</p></div></details>
 <details><summary>Do you handle friable and non-friable asbestos?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. We handle bonded asbestos jobs from first inspection to completion paperwork, and arrange friable asbestos removal through licensed partners. The method, notifications and the final inspection depend on the material and the site.</p></div></details>
 <details><summary>How much does asbestos removal cost?<i aria-hidden="true"></i></summary><div class="ans"><p>Costs depend on the material, how much there is, access, containment, disposal and the final inspection. We tell you if an inspection is needed and confirm any fees before we start.</p></div></details>
 <details><summary>Can people stay in the property during removal?<i aria-hidden="true"></i></summary><div class="ans"><p>Occupants must stay out of the asbestos removal work area. Whether other areas may remain occupied is determined by the risk assessment and the required separation and safety controls.</p></div></details>
@@ -839,7 +841,7 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
 <details><summary>Do you organise the completion paperwork?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. We organise the independent final inspection. After licensed removal, an independent licensed asbestos assessor (or, for some bonded asbestos work, an independent competent person) inspects the area and issues the completion paperwork before it is reoccupied.</p></div></details>
 <details><summary>Which areas do you cover?<i aria-hidden="true"></i></summary><div class="ans"><p>Brisbane northside and the City of Moreton Bay come first, and we&#x27;re based in Bray Park QLD 4500. We also work across Greater Brisbane, including the southside, and the Sunshine Coast. Call 0403 126 276 to check your suburb.</p></div></details>
 
-        <div class="faq-none" id="faqNone" hidden><p>No match. Call Liam on <a href="tel:+61403126276">0403 126 276</a> or <a href="#quote" data-open-quote>send a free quote request</a>.</p></div>
+        <div class="faq-none" id="faqNone" hidden><p>No match. Call <a href="tel:+61403126276">0403 126 276</a> or <a href="#quote" data-open-quote>send a free quote request</a>.</p></div>
       </div>
     </div>
   </div>
@@ -853,13 +855,13 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
       <div data-in>
         <span class="mono kick">Free, no-obligation</span>
         <h2 id="final-h"><span class="fl">Found something?</span> <span class="fl fl-c">Don't touch it.</span> <span class="fl">Send us a photo.</span></h2>
-        <p>Tell us what it is and where. We'll send a clear written quote, or call and talk straight to Liam. No call centre.</p>
+        <p>Tell us what it is and where. We'll send a clear written quote, or call us direct. No call centre.</p>
         <ul class="fin-trust">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke="#ed713c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Class B licensed · WorkSafe QLD 2331898</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke="#ed713c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Licensed · WorkSafe QLD 2331898</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke="#ed713c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>5.0 from 8 Google reviews</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 5 5 9-10" stroke="#ed713c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Written quote, no obligation</li>
         </ul>
-        <div class="cta-row"><a class="btn btn-g mag" href="tel:+61403126276">Call Liam 0403 126 276</a></div>
+        <div class="cta-row"><a class="btn btn-g mag" href="tel:+61403126276">Call 0403 126 276</a></div>
       </div>
       <div class="qwrap glass" data-in id="quoteWrap">
 <form class="qform" id="qf-final" action="https://formsubmit.co/info@alliancegroups.com.au" method="POST" enctype="multipart/form-data" data-form-type="quote" data-stepper>
@@ -934,18 +936,18 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
     <button class="btn btn-g qf-next" type="button" data-next>Next</button>
   </div>
   <ul class="qf-trust" aria-label="Why people send a quote request">
-    <li>Class B licensed · WorkSafe QLD 2331898</li>
+    <li>Licensed · WorkSafe QLD 2331898</li>
     <li>5.0 from 8 Google reviews</li>
     <li>Free, no-obligation written quote</li>
   </ul>
-  <a class="qf-call" href="tel:+61403126276"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> or call Liam 0403 126 276</a>
+  <a class="qf-call" href="tel:+61403126276"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> or call 0403 126 276</a>
   <p class="qf-note">We only use your details to reply to this enquiry. <a href="https://alliancegroups.com.au/privacy/">Privacy policy</a>. For immediate danger call 000.</p>
 </form>
 
         <div class="qthanks" id="qThanks" hidden tabindex="-1">
           <span class="mono kick">Request received</span>
           <h3>Thanks. We've got your details.</h3>
-          <ul class="qt-list"><li>We look at what you've sent: the job type, size, timing and photo.</li><li>We reply with a clear written quote.</li><li>Urgent or storm damage? Call Liam now on <a href="tel:+61403126276">0403 126 276</a>, 24/7.</li></ul>
+          <ul class="qt-list"><li>We look at what you've sent: the job type, size, timing and photo.</li><li>We reply with a clear written quote.</li><li>Urgent or storm damage? Call now on <a href="tel:+61403126276">0403 126 276</a>, 24/7.</li></ul>
           <a class="btn btn-g" href="#top">Back to the top</a>
         </div>
       </div>
@@ -956,17 +958,17 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
 
 <footer>
   <div class="fgrid">
-    <div><a class="brand" href="https://alliancegroups.com.au/"><img class="brand-logo" src="assets/img/logo-full-copper.png" alt="Alliance Group. Structure. Safety. Standards." width="461" height="437" loading="lazy"></a><p style="margin-top:14px;max-width:320px">Class B licensed asbestos removal, testing and 24/7 make-safe. Based in Bray Park QLD 4500: Brisbane northside and Moreton Bay first, plus Greater Brisbane and the Sunshine Coast.</p></div>
+    <div><a class="brand" href="https://alliancegroups.com.au/"><img class="brand-logo" src="assets/img/logo-full-copper.png" alt="Alliance Group. Structure. Safety. Standards." width="461" height="437" loading="lazy"></a><p style="margin-top:14px;max-width:320px">Licensed asbestos removal, testing and 24/7 make-safe. Based in Bray Park QLD 4500: Brisbane northside and Moreton Bay first, plus Greater Brisbane and the Sunshine Coast.</p></div>
     <div><h4>Services</h4><a href="https://alliancegroups.com.au/asbestos-removal-brisbane/">Asbestos removal</a><a href="https://alliancegroups.com.au/asbestos-testing-inspection-brisbane/">Testing &amp; inspection</a><a href="https://alliancegroups.com.au/emergency-hazmat-response/">24/7 emergency</a><a href="https://alliancegroups.com.au/mould-remediation/">Mould remediation</a></div>
     <div><h4>Areas</h4><a href="https://alliancegroups.com.au/service-areas/">Brisbane northside</a><a href="https://alliancegroups.com.au/service-areas/">Moreton Bay</a><a href="https://alliancegroups.com.au/service-areas/">Greater Brisbane</a><a href="https://alliancegroups.com.au/service-areas/">Sunshine Coast</a></div>
     <div><h4>Company</h4><a href="https://alliancegroups.com.au/about/">About</a><a href="https://alliancegroups.com.au/answers/">Answers</a><a href="https://alliancegroups.com.au/jobs/">Job write-ups</a><a href="https://alliancegroups.com.au/compliance-shield/">Compliance Shield™</a><a href="https://alliancegroups.com.au/partners/">Work with us</a><a href="https://alliancegroups.com.au/portal/">Member Portal</a></div>
     <div><h4>Contact</h4><a href="tel:+61403126276">0403 126 276 (24/7)</a><a href="mailto:info@alliancegroups.com.au">info@alliancegroups.com.au</a><a href="https://www.google.com/maps/place/Alliance+Building+%26+Hazmat+Group/@-27.2798554,152.9845295,9z/data=!4m8!3m7!1s0x6b93fda98c9ebc45:0x5897928be5826138!8m2!3d-27.2798554!4d152.9845295!9m1!1b1!16s%2Fg%2F11wtl1c8mb" rel="noopener">Google reviews</a></div>
   </div>
-  <div class="fbase">© 2026 Alliance Building &amp; Hazmat Group · ABN 52 359 709 869 · Class B licensed asbestos removal · WorkSafe QLD licence 2331898 · <a href="https://alliancegroups.com.au/privacy/">Privacy</a></div>
+  <div class="fbase">© 2026 Alliance Building &amp; Hazmat Group · ABN 52 359 709 869 · Licensed asbestos removal · WorkSafe QLD licence 2331898 · <a href="https://alliancegroups.com.au/privacy/">Privacy</a></div>
 </footer>
 
 <button class="pill mag" id="pill" type="button" data-open-quote aria-controls="panelWrap" aria-expanded="false"><span class="dot" aria-hidden="true"></span>Get a free quote</button>
-<div class="mbar" id="mbar" role="region" aria-label="Quick quote and call"><button class="btn btn-p" type="button" data-open-quote>Get a free quote</button><a class="btn btn-g" href="tel:+61403126276">Call Liam</a></div>
+<div class="mbar" id="mbar" role="region" aria-label="Quick quote and call"><button class="btn btn-p" type="button" data-open-quote>Get a free quote</button><a class="btn btn-g" href="tel:+61403126276">Call now</a></div>
 <div class="panel-wrap" id="panelWrap" aria-hidden="true">
   <div class="panel-bd" data-close></div>
   <div class="panel glass" role="dialog" aria-modal="true" aria-label="Get a free asbestos quote" id="panel">
@@ -1043,11 +1045,11 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
     <button class="btn btn-g qf-next" type="button" data-next>Next</button>
   </div>
   <ul class="qf-trust" aria-label="Why people send a quote request">
-    <li>Class B licensed · WorkSafe QLD 2331898</li>
+    <li>Licensed · WorkSafe QLD 2331898</li>
     <li>5.0 from 8 Google reviews</li>
     <li>Free, no-obligation written quote</li>
   </ul>
-  <a class="qf-call" href="tel:+61403126276"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> or call Liam 0403 126 276</a>
+  <a class="qf-call" href="tel:+61403126276"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> or call 0403 126 276</a>
   <p class="qf-note">We only use your details to reply to this enquiry. <a href="https://alliancegroups.com.au/privacy/">Privacy policy</a>. For immediate danger call 000.</p>
 </form>
 
@@ -1080,6 +1082,22 @@ var wait=function(fn,ms){return setTimeout(fn,reduce?0:ms)};
 /* ---- scroll-into-view reveals (opacity/transform only, <400 ms) ---- */
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.08}):null;
 $$('[data-in]').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+
+/* ---- hero film: real job footage, loads after the page, plays only while the hero is in view ---- */
+(function(){
+  var v=$('#heroFilm'),h=$('#top');if(!v||!h||reduce)return;
+  var sd=navigator.connection&&navigator.connection.saveData;if(sd)return;
+  var ok=false;
+  function start(){
+    var srcs=$$('source[data-src]',v),pick=srcs.filter(function(x){var m=x.getAttribute('media');return m?matchMedia(m).matches:true})[0];
+    if(!pick)return;v.src=pick.getAttribute('data-src');v.load();
+    v.addEventListener('playing',function(){v.classList.add('on')},{once:true});
+    ok=true;var p=v.play();if(p&&p.catch)p.catch(function(){});
+    if(io)new IntersectionObserver(function(es){es.forEach(function(e){if(!ok)return;if(e.isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){})}else v.pause()})}).observe(h);
+  }
+  function later(){setTimeout(start,H.classList.contains('veil-on')?1600:400)}
+  if(D.readyState==='complete')later();else addEventListener('load',later);
+})();
 
 /* ---- CLEARED one-shot + lazy video, only plays while in view ---- */
 (function(){
@@ -1300,7 +1318,7 @@ function tabs(list,sel,onGo){
     fence:{l:'Fence',sub:'Old fence sheeting? Don\u2019t break it up.',desc:'Fibro fence sheets shed fibres when cut, cracked or hosed. Leave them standing and we\u2019ll tell you what it is and what to do.',cap:null,svc:'Asbestos removal'},
     flooring:{l:'Flooring / vinyl',sub:'Old vinyl or floor tiles? Don\u2019t lift or sand them.',desc:'Older vinyl sheet, tiles and the glue underneath can contain asbestos. Leave the floor covering down until it\u2019s tested.',cap:'On site \u00b7 Flooring',svc:'Asbestos removal'},
     meter:{l:'Meter board',sub:'Old meter board? Don\u2019t drill, screw or cut it.',desc:'Older meter boards often have asbestos backing. Your electrician isolates the power, we remove the board and clean up, it\u2019s independently checked, and the new board goes in.',cap:null,svc:'Meter board removal'},
-    emergency:{l:'Damaged / emergency',sub:'Storm, fire or impact damage? Call now.',desc:'We make the site safe first, then plan the removal. Call Liam on 0403 126 276, any time, and send photos if you can.',cap:'On site \u00b7 Danger tape and skip bin',svc:'Emergency / storm damage'},
+    emergency:{l:'Damaged / emergency',sub:'Storm, fire or impact damage? Call now.',desc:'We make the site safe first, then plan the removal. Call 0403 126 276, any time, and send photos if you can.',cap:'On site \u00b7 Danger tape and skip bin',svc:'Emergency / storm damage'},
     notsure:{l:'Not sure',sub:'Not sure what it is? Start with a photo.',desc:'Send a photo and your suburb. We\u2019ll tell you what it looks like and whether it needs testing.',cap:'On site \u00b7 Porch taped off',svc:'Asbestos testing & inspection'}
   };
   var root=$('.finder');if(!root)return;
@@ -1309,7 +1327,7 @@ function tabs(list,sel,onGo){
   function pick(key,focus){
     var j=JOBS[key];if(!j)return;warm();
     opts.forEach(function(o){var on=o.dataset.job===key;o.setAttribute('aria-checked',on?'true':'false');o.tabIndex=on?0:-1;if(on&&focus)o.focus()});
-    sub.textContent=j.sub;desc.textContent=j.desc;desc.hidden=false;cap.textContent=j.cap||defCap;
+    sub.textContent=j.sub;desc.textContent=j.desc;desc.hidden=false;
     out.classList.remove('swap');void out.offsetWidth;out.classList.add('swap');
     var has=imgs.some(function(im){return im.dataset.job===key});imgs.forEach(function(im){im.classList.toggle('on',has?im.dataset.job===key:im.dataset.job==='default')});
     if(key==='emergency'){cta.removeAttribute('data-open-quote');cta.href='tel:+61403126276';cta.innerHTML='Call now 0403 126 276';}
@@ -1379,13 +1397,13 @@ function tabs(list,sel,onGo){
   var S=[
     {t:'Asbestos removal',l:'Fibro walls, eaves, roofs, bathrooms and meter boards, taken out by a licensed crew and signed off.',b:['The area is sealed and signed before any work starts.','Material is wetted, wrapped and removed by the licensed crew.','Legal disposal, then an independent final inspection and the completion paperwork.','Friable asbestos is handed to licensed partners.'],svc:'Asbestos removal',u:'https://alliancegroups.com.au/asbestos-removal-brisbane/'},
     {t:'Testing & inspection',l:'Find out what it is before anyone touches it.',b:['We take a sample and send it to an accredited lab.','You get a clear result and what it means for the job.','Until the result is back, please don\u2019t cut, drill or sand the material.'],svc:'Asbestos testing & inspection',u:'https://alliancegroups.com.au/asbestos-testing-inspection-brisbane/'},
-    {t:'Emergency make-safe',l:'Storm, fire or impact damage that has disturbed old materials.',b:['Call Liam on 0403 126 276 any time, 24/7.','We make the site safe first, then plan the removal.','Photos of the damage help us triage faster.'],svc:'Emergency / storm damage',u:'https://alliancegroups.com.au/emergency-hazmat-response/'},
+    {t:'Emergency make-safe',l:'Storm, fire or impact damage that has disturbed old materials.',b:['Call 0403 126 276 any time, 24/7.','We make the site safe first, then plan the removal.','Photos of the damage help us triage faster.'],svc:'Emergency / storm damage',u:'https://alliancegroups.com.au/emergency-hazmat-response/'},
     {t:'Mould & compliance',l:'Mould remediation and the paperwork landlords, strata and owners need.',b:['Mould remediation in homes and commercial spaces.','Asbestos registers and compliance documents.','Clear records you can hand to an agent, insurer or strata manager.'],svc:'Mould remediation',u:'https://alliancegroups.com.au/mould-remediation/'}
   ];
   var body=$('#svcBody'),det=$('#svcDetail'),list=$('.svc');if(!body)return;
   function render(i,swap){
     var s=S[i];
-    body.innerHTML='<div><h3>'+s.t.replace('&','&amp;')+'</h3><p class="sd-lede">'+s.l+'</p><div class="sd-act"><button type="button" class="btn btn-p btn-sm" data-pick="'+i+'">Get a free quote <span class="btn-arrow" aria-hidden="true">\u2192</span></button><a class="btn btn-g btn-sm" href="tel:+61403126276">Call Liam 0403 126 276</a></div><a class="sd-more" href="'+s.u+'">More about '+s.t.toLowerCase().replace('&','&amp;')+'</a></div><ul class="sd-list">'+s.b.map(function(x){return '<li>'+ck+'<span>'+x+'</span></li>'}).join('')+'</ul>';
+    body.innerHTML='<div><h3>'+s.t.replace('&','&amp;')+'</h3><p class="sd-lede">'+s.l+'</p><div class="sd-act"><button type="button" class="btn btn-p btn-sm" data-pick="'+i+'">Get a free quote <span class="btn-arrow" aria-hidden="true">\u2192</span></button><a class="btn btn-g btn-sm" href="tel:+61403126276">Call 0403 126 276</a></div><a class="sd-more" href="'+s.u+'">More about '+s.t.toLowerCase().replace('&','&amp;')+'</a></div><ul class="sd-list">'+s.b.map(function(x){return '<li>'+ck+'<span>'+x+'</span></li>'}).join('')+'</ul>';
     det.setAttribute('aria-labelledby','svc-t'+i);
     if(swap){body.classList.remove('swap');void body.offsetWidth;body.classList.add('swap')}
     $$('.card',list).forEach(function(c,k){c.classList.toggle('on',k===i)});
