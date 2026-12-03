@@ -188,8 +188,8 @@ def build(page):
 <link rel="preload" href="../assets/fonts/ibm-plex-sans-condensed-normal-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/{path}.webp" as="image" fetchpriority="high">
 <script>document.documentElement.className+=' js'</script>
-<link rel="stylesheet" href="../assets/css/v4.css?v=20261203b">
-<link rel="stylesheet" href="../assets/css/v4-pages.css?v=20261203b">
+<link rel="stylesheet" href="../assets/css/v4.css?v=20261204">
+<link rel="stylesheet" href="../assets/css/v4-pages.css?v=20261204">
 {schema(page)}
 </head>
 <body class="inner">
@@ -200,7 +200,7 @@ def build(page):
 <main id="main">
 {main}
 </main>
-{tail}{panel}<script src="../assets/js/v4.js?v=20261203b"></script>
+{tail}{panel}<script src="../assets/js/v4.js?v=20261204"></script>
 {INTAKE_JS if page.get("intake") else ""}
 </body>
 </html>

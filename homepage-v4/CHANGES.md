@@ -71,3 +71,13 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
   - `gtag('config','AW-18006768389')`, so the Google Ads tag is on every v4 page
 - Still to do in the GA4 and Google Ads admin screens: mark `generate_lead` and `phone_call_click` as key events in GA4, then import them into Google Ads as conversions.
 - Shared assets bumped to `?v=20261203b`.
+
+## Pass 7: Google Ads conversions, crew scene, scene dissolves (4 Dec 2026)
+- **Google Ads conversions.** The Ads account reachable from info@alliancegroups.com.au is "Alliance Building & Hazmat Group", tag **AW-17882036748**. That is not the AW-18006768389 tag the old pages used: no account under info@ owns 18006768389. Two conversion actions were created there on 4 Dec, and both are wired in:
+  - "Website quote request" (Submit lead form, count One): `AW-17882036748/z6cpCMzi1MQdEIz06M5C`. It fires on a validated quote submit.
+  - "Click to call (1)" (Phone call lead): `AW-17882036748/rvMrCM_i1MQdEIz06M5C`. It fires on a tel: tap.
+  - Both tags are configured (AW-17882036748 and AW-18006768389). The GA4 `generate_lead` / `phone_call_click` events still fire.
+  - GA4 `G-ERL9GEWR1B` isn't in any Analytics account under info@, so key events couldn't be marked there. The only stream under info@ (G-31SMF1QV79, "Website Analysis" account) has received no data in 48h.
+- **CLEARED removed.** It's replaced by a pinned crew scene using the real Alliance roof-strip photo: a crew member in coveralls and a respirator on the roof, with the ute behind. The photo pushes in from dark, then "Our crew. / On your job. / Done properly." arrive line by line, followed by the CTA.
+- **Scene-to-scene dissolves on every page.** Each section's content fades and rises in as it arrives and fades out as it leaves, so the page flows like cuts in a film. Every section is fully visible once it's in place (tested on all 9 pages at 1440 and 390). Off under reduced-motion.
+- Assets `?v=20261204`.

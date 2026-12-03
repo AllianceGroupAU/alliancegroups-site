@@ -185,32 +185,22 @@ html.motion .scroll-cue i{animation:cue 2.2s var(--ease) infinite;transform-orig
 @keyframes cue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 
 /* CLEARED band: signature moment 2 */
-.cine{position:relative;height:340vh;background:#000}
-.cine-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
-.cine-frames .cf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;opacity:0;will-change:opacity,transform;filter:saturate(.85) contrast(1.05)}
-.cine-frames .cf[data-i="0"]{opacity:1}
-.cine-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(3,7,11,.88) 0%,rgba(3,7,11,.45) 45%,rgba(3,7,11,.15) 100%),linear-gradient(0deg,rgba(3,7,11,.9),transparent 45%)}
-.cine .knock{opacity:0;will-change:opacity;background:rgba(3,7,11,.45);mix-blend-mode:normal}
-.cine .knock span{color:var(--ivory);text-shadow:0 10px 60px rgba(0,0,0,.6)}
-.cine .knock span{opacity:1!important;animation:none!important;will-change:transform}
-.cine-copy{position:absolute;z-index:3;left:0;right:0;bottom:clamp(28px,7vh,72px);max-width:1440px;margin:0 auto}
-.cine-steps{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,48px);max-width:1100px}
-.cs{display:flex;flex-direction:column;gap:6px;opacity:.32;transition:opacity .5s var(--ease),transform .5s var(--ease);transform:translateY(8px)}
-.cs.on{opacity:1;transform:none}
-.cs.done{opacity:.7;transform:none}
-.cs-n{color:var(--copper)}
-.cs b{font:600 clamp(34px,4.4vw,72px)/.95 var(--display);color:var(--ivory)}
-.cs.on b{color:var(--ivory)}
-.cs[data-i="2"].on b{color:var(--copper)}
-.cs-t{font-size:16px;color:var(--ivory2);max-width:30ch}
-.cine-bar{margin-top:26px;height:2px;background:rgba(239,230,212,.18);max-width:1100px}
-.cine-bar i{display:block;height:100%;width:0;background:var(--copper);box-shadow:0 0 12px var(--copper)}
-html:not(.motion) .cine{height:auto}
-html:not(.motion) .cine-stage{position:relative;height:auto;min-height:80vh}
-html:not(.motion) .cine-frames .cf[data-i="2"]{opacity:1}
-html:not(.motion) .cine .knock{opacity:1}
-html:not(.motion) .cs{opacity:1;transform:none}
-html:not(.motion) .cine-copy{position:relative;padding:60vh var(--px) 56px}
+.crew{position:relative;height:260vh;background:#000}
+.crew-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;display:flex;align-items:flex-end}
+.crew-img{position:absolute;inset:0;will-change:transform,filter}
+.crew-img img{width:100%;height:100%;object-fit:cover;object-position:30% 55%;transform-origin:25% 60%}
+.crew-box{margin-left:auto;width:min(600px,100%)}
+.crew-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(3,7,11,.92) 0%,rgba(3,7,11,.6) 40%,rgba(3,7,11,.05) 75%),linear-gradient(0deg,rgba(3,7,11,.92),transparent 55%);will-change:opacity}
+.crew-copy{position:relative;z-index:2;width:100%;max-width:1440px;margin:0 auto;padding-bottom:clamp(40px,10vh,110px)}
+.crew-h{font:600 clamp(48px,7vw,120px)/.95 var(--display);color:var(--ivory);margin:14px 0 18px;letter-spacing:-.01em}
+.crew-h .cl{display:block;will-change:opacity,transform}
+.crew-h .cl-c{color:var(--copper)}
+.crew-p{max-width:44ch;font-size:clamp(17px,1.3vw,20px);color:var(--ivory2);margin:0 0 26px}
+.crew-p,.crew-cta{will-change:opacity,transform}
+html:not(.motion) .crew{height:auto}
+html:not(.motion) .crew-stage{position:relative;min-height:90vh}
+/* scene transitions: each section's content dissolves in and out as it crosses the screen */
+html.motion .sec>.wrap,html.motion .sec>.sec-in{will-change:opacity,transform}
 .knock{position:absolute;inset:0;z-index:2;background:var(--void);mix-blend-mode:multiply;display:grid;place-items:center}
 .knock span{display:block;color:var(--ivory);font:600 clamp(60px,16.4vw,308px)/.86 var(--display);letter-spacing:.008em;text-align:center;padding:0 .02em;transform-origin:50% 55%}
 @keyframes knock{from{opacity:0;transform:scale(1.14);letter-spacing:.06em}to{opacity:1;transform:none;letter-spacing:.008em}}
@@ -541,12 +531,10 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
   .ba-grid{grid-template-columns:1fr}
   .svc{grid-template-columns:1fr 1fr;gap:10px}
   .knock{place-items:start center;padding-top:34vh}
-  .cine .knock span{font-size:17vw}
-  .cine{height:300vh}
-  .cine-steps{grid-template-columns:1fr;gap:10px}
-  .cs{display:none}.cs.on{display:flex}
-  .cs b{font-size:clamp(40px,12vw,56px)}
-  html:not(.motion) .cs{display:flex}
+  .crew{height:220vh}
+  .crew-img img{object-position:22% 60%}
+  .crew-shade{background:linear-gradient(0deg,rgba(3,7,11,.95) 0%,rgba(3,7,11,.7) 45%,rgba(3,7,11,.1) 80%)}
+  .crew-h{font-size:clamp(46px,14vw,68px)}
   .card{min-height:280px}
   .card h3{font-size:24px}
   .card .cp{display:none}
@@ -651,26 +639,17 @@ footer{position:relative;z-index:8;background:var(--obsidian);padding:80px var(-
   <div class="scroll-cue mono" aria-hidden="true"><i></i>Scroll</div>
 </section>
 
-<!-- SIGNATURE MOMENT 2: CLEARED (scroll-driven sequence) -->
-<section class="cine" id="cleared" aria-labelledby="cine-h">
-  <div class="cine-stage">
-    <div class="cine-frames" aria-hidden="true">
-      <img class="cf" data-i="0" data-src="assets/img/story2-containment-1080.webp" alt="" width="900" height="1200">
-      <img class="cf" data-i="1" data-src="assets/img/story-during-1080.webp" alt="" width="900" height="1200">
-      <img class="cf" data-i="2" data-src="assets/img/story-after-1080.webp" alt="" width="900" height="1200">
-    </div>
-    <div class="cine-shade" aria-hidden="true"></div>
-    <div class="knock" aria-hidden="true"><span id="knockWord">CLEARED</span></div>
-    <div class="cine-copy wrap">
-      <span class="mono kick">How every job ends</span>
-      <h2 id="cine-h" class="sr">Contained. Removed. Signed off.</h2>
-      <ol class="cine-steps" aria-hidden="false">
-        <li class="cs" data-i="0"><span class="cs-n mono">01</span><b>Contained.</b><span class="cs-t">The area is sealed, signed and kept wet before anything is touched.</span></li>
-        <li class="cs" data-i="1"><span class="cs-n mono">02</span><b>Removed.</b><span class="cs-t">Licensed crew, wet methods, double-wrapped and off to licensed disposal.</span></li>
-        <li class="cs" data-i="2"><span class="cs-n mono">03</span><b>Signed off.</b><span class="cs-t">Independent final inspection, and the completion paperwork in your hands.</span></li>
-      </ol>
-      <div class="cine-bar" aria-hidden="true"><i></i></div>
-    </div>
+<!-- SIGNATURE MOMENT 2: the crew (pinned, scroll-scrubbed scene) -->
+<section class="crew" id="crew" aria-labelledby="crew-h">
+  <div class="crew-stage">
+    <div class="crew-img" aria-hidden="true"><img data-src="assets/img/hero-roofcrew-1600.webp" alt="" width="1600" height="900"></div>
+    <div class="crew-shade" aria-hidden="true"></div>
+    <div class="crew-copy wrap"><div class="crew-box">
+      <span class="mono kick">Real Alliance job</span>
+      <h2 id="crew-h" class="crew-h"><span class="cl" data-i="0">Our crew.</span> <span class="cl" data-i="1">On your job.</span> <span class="cl cl-c" data-i="2">Done properly.</span></h2>
+      <p class="crew-p">Licensed, kitted out and working to a plan, from the first sheet off to the final inspection.</p>
+      <div class="cta-row crew-cta"><a class="btn btn-p mag" href="#quote" data-open-quote>Get a free quote <span class="btn-arrow" aria-hidden="true">→</span></a><a class="btn btn-g" href="tel:+61403126276">Call 0403 126 276</a></div>
+    </div></div>
   </div>
 </section>
 
@@ -1162,35 +1141,39 @@ if(('IntersectionObserver' in window)&&!reduce){
   if(D.readyState==='complete')later();else addEventListener('load',later);
 })();
 
-/* ---- CLEARED: pinned, scroll-scrubbed sequence (contained -> removed -> signed off) ---- */
+/* ---- crew scene: pinned; image pushes in from dark, lines arrive one by one ---- */
 (function(){
-  var sec=$('#cleared');if(!sec)return;
-  var fr=$$('.cf',sec),st=$$('.cs',sec),kn=$('.knock',sec),kw=$('#knockWord'),bar=$('.cine-bar i',sec);
-  var loaded=false;function load(){if(loaded)return;loaded=true;fr.forEach(function(im){im.src=im.getAttribute('data-src')})}
+  var sec=$('#crew');if(!sec)return;
+  var im=$('.crew-img',sec),img=$('img',im),sh=$('.crew-shade',sec),ls=$$('.cl',sec),p2=$('.crew-p',sec),ct=$('.crew-cta',sec);
+  var loaded=false;function load(){if(loaded)return;loaded=true;img.src=img.getAttribute('data-src')}
   if('IntersectionObserver' in window){new IntersectionObserver(function(es,ob){if(es[0].isIntersecting){load();ob.disconnect()}},{rootMargin:'900px 0px'}).observe(sec)}else load();
   if(reduce){load();return}
-  var tick=false,clamp=function(v){return v<0?0:v>1?1:v};
+  var tick=false,c=function(v){return v<0?0:v>1?1:v};
+  function show(el,k){el.style.opacity=k.toFixed(3);el.style.transform='translate3d(0,'+((1-k)*36).toFixed(1)+'px,0)'}
   function run(){tick=false;
     var r=sec.getBoundingClientRect(),span=sec.offsetHeight-innerHeight;if(span<=0)return;
-    var p=clamp(-r.top/span);
-    /* three frames crossfade over the first 78%, each pushing in slowly */
-    var seg=.78/3;
-    fr.forEach(function(im,i){
-      var a=i*seg,local=(p-a)/seg,o;
-      if(i===0)o=1-clamp((p-(seg*.75))/(seg*.5));
-      else o=clamp((p-(a-seg*.25))/(seg*.5))*(i===fr.length-1?1:1-clamp((p-(a+seg*.75))/(seg*.5)));
-      im.style.opacity=o.toFixed(3);
-      im.style.transform='scale('+(1.16-.12*clamp(local)).toFixed(4)+')';
-    });
-    var cur=Math.min(2,Math.floor(p/seg));
-    st.forEach(function(li,i){li.classList.toggle('on',i===cur);li.classList.toggle('done',i<cur)});
-    /* CLEARED lands over the finished room in the last stretch */
-    var k=clamp((p-.74)/.2);
-    kn.style.opacity=k.toFixed(3);
-    kw.style.transform='scale('+(1.6-.6*k).toFixed(4)+')';
-    kw.style.letterSpacing=(0.008+0.12*(1-k)).toFixed(3)+'em';
-    if(bar)bar.style.width=(p*100).toFixed(2)+'%';
+    var p=c(-r.top/span),pre=c((innerHeight-r.top)/innerHeight);
+    im.style.transform='scale('+(1.28-.22*p).toFixed(4)+') translate3d('+(-2+4*p).toFixed(2)+'%,0,0)';
+    im.style.filter='brightness('+(0.35+0.65*c(pre*.6+p*.8)).toFixed(3)+')';
+    ls.forEach(function(l,i){show(l,c((p-.08-i*.16)/.14))});
+    show(p2,c((p-.56)/.14));show(ct,c((p-.66)/.14));
   }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(run)}},{passive:true});
+  addEventListener('resize',run);run();
+})();
+
+/* ---- scene-to-scene: section content dissolves in as it arrives and out as it leaves ---- */
+(function(){
+  if(reduce)return;
+  var secs=$$('.sec').filter(function(x){return !x.closest('.crew')&&x.id!=='top'}),tick=false,c=function(v){return v<0?0:v>1?1:v};
+  var tgt=secs.map(function(x){return x.querySelector(':scope>.wrap')||x.firstElementChild}).filter(Boolean);
+  function run(){tick=false;var vh=innerHeight;
+    tgt.forEach(function(w){var r=w.parentNode.getBoundingClientRect();
+      if(r.bottom<-50||r.top>vh+50)return;
+      var a=c((vh-r.top)/(vh*.55)),b=c(r.bottom/(vh*.5)),k=Math.min(a,b),e=1-k;
+      w.style.opacity=(0.08+0.92*k).toFixed(3);
+      w.style.transform='translate3d(0,'+((1-a)*60-(1-b)*40).toFixed(1)+'px,0) scale('+(1-e*.03).toFixed(4)+')';
+    });}
   addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(run)}},{passive:true});
   addEventListener('resize',run);run();
 })();
@@ -1254,9 +1237,13 @@ var panelOpen=false;
 window.dataLayer=window.dataLayer||[];
 var gt=function(){window.dataLayer.push(arguments)};
 gt('config','AW-18006768389');
+gt('config','AW-17882036748');
+var CONV={lead:'AW-17882036748/z6cpCMzi1MQdEIz06M5C',call:'AW-17882036748/rvMrCM_i1MQdEIz06M5C'};
 var track=function(ev,params){try{params=params||{};params.transport_type='beacon';gt('event',ev,params)}catch(e){}};
 D.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"],a[href^="mailto:"]');if(!a)return;
-  track(a.href.indexOf('tel:')===0?'phone_call_click':'email_click',{link_url:a.getAttribute('href'),page_path:location.pathname})},true);
+  var tel=a.href.indexOf('tel:')===0;
+  track(tel?'phone_call_click':'email_click',{link_url:a.getAttribute('href'),page_path:location.pathname});
+  if(tel)track('conversion',{send_to:CONV.call,value:1.0,currency:'AUD'})},true);
 
 /* ---- attribution + quote forms ---- */
 var forms=$$('form[data-stepper]');
@@ -1311,6 +1298,7 @@ var steppers=forms.map(function(f){
     var b=$('.qf-submit',f);if(b){b.classList.add('sending');b.setAttribute('aria-busy','true')}
     var sv=$('input[name=service]:checked',f),tm=$('input[name=timing]:checked',f);
     track('generate_lead',{form_id:f.id,service:sv?sv.value:'',timing:tm?tm.value:'',page_path:location.pathname});
+    track('conversion',{send_to:CONV.lead,value:1.0,currency:'AUD'});
   });
   /* photo field */
   var file=$('input[type=file]',f),note=$('[data-file-note]',f),th=$('[data-thumb]',f),up=$('.upload',f),orig=note?note.textContent:'';
