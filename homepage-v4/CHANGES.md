@@ -58,3 +58,7 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
 - Shared files: `assets/css/v4.css` (the homepage stylesheet), `assets/css/v4-pages.css` and `assets/js/v4.js` (the homepage script). The homepage itself stays self-contained.
 - Inner pages reuse images already on the live site (`/assets/jobs/`, `/assets/nd/img/`). Copies are included here for the preview, and they don't need uploading again.
 - Generator: `tools/v4-pages/` in the repo (`build_pages.py`, `content.py`, `pages.css`). Edit `content.py`, then run `python3 build_pages.py <build dir>`.
+
+## Pass 5: CLEARED goes full cinematic (3 Dec 2026, 9:30pm)
+- The CLEARED band is now a pinned, scroll-driven sequence about 3.4 screens long. It plays three real job stages full-screen, each slowly pushing in: Contained (sealed doorway), Removed (stripped to the frame) and Signed off (cleared frame). The matching step lights up with a copper progress line, and CLEARED stamps over the finished room at the end. Reduced-motion visitors get a static version.
+- llms.txt: the live file (more complete than ours) is kept, and only "Class B" was removed.
