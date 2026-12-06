@@ -1,7 +1,6 @@
 (() => {
   'use strict';
 
-  const form = document.querySelector('[data-emergency-intake]');
   const form = document.querySelector('[data-emergency-intake], [data-detailed-intake]');
   if (!form) return;
 
