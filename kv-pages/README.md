@@ -7,4 +7,4 @@ approves, and the original is first saved under `backup:<date>-<label>:<key>`.
 
 - `price-guide/index.html` and `assets/instant-price.js`: instant price and booking request.
   Fixed prices come from the owner's own sent quotes (meter board $1,100 inc GST, standard bathroom
-  $3,600). Deposits follow the QBCC domestic limits. No payment is taken on the page.
+  $3,600). Deposit is 30%, the owner's standard. No payment is taken on the page.

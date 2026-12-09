@@ -33,11 +33,12 @@
     }
   };
 
-  /* Queensland domestic building deposit limits (QBCC): 20% up to $3,300,
-   * 10% from $3,301 to $19,999, 5% from $20,000. */
+  /* Owner's standard deposit: 30% of the price, balance on completion
+   * (as on his sent quotes, e.g. AG-Q-20261119-01). Removal work is licensed
+   * by WorkSafe Queensland. */
+  var DEPOSIT_RATE = 0.3;
   function depositFor(priceIncGst) {
-    var rate = priceIncGst <= 3300 ? 0.2 : priceIncGst < 20000 ? 0.1 : 0.05;
-    return Math.floor(priceIncGst * rate);
+    return Math.round(priceIncGst * DEPOSIT_RATE);
   }
 
   /* Returns { kind: "fixed" | "quote" | "friable" | "none", ... } */
