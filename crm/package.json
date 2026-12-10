@@ -1,0 +1,16 @@
+{
+  "name": "alliance-revenue-engine",
+  "private": true,
+  "type": "module",
+  "description": "Private Compliance Shield CRM, pipeline and draft factory for Alliance Group (Cloudflare Worker + D1).",
+  "scripts": {
+    "bundle": "node scripts/bundle.mjs",
+    "test": "node scripts/bundle.mjs && node --test --test-timeout=90000 test/*.test.js",
+    "test:ui": "node test/ui/mobile.mjs",
+    "preview": "node scripts/bundle.mjs && node scripts/preview.mjs",
+    "deploy:check": "npx wrangler@4 deploy --dry-run"
+  },
+  "devDependencies": {
+    "miniflare": "^4.0.0"
+  }
+}

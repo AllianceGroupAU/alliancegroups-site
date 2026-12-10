@@ -1,0 +1,28 @@
+// Alliance Compliance Shield Revenue Engine — deploy configuration.
+// NOT DEPLOYED. Deploying needs Liam's approval (see docs/revenue-engine/IMPLEMENTATION_PLAN.md, "Launch").
+// Deliberately has NO send_email, queue, R2 or service bindings: this Worker cannot send messages or move money.
+{
+  "name": "alliance-revenue-engine",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-01",
+  // Reached only via its workers.dev hostname, behind its OWN Cloudflare Access app
+  // (never an "all workers" app — see the Cloudflare setup record). No route on alliancegroups.com.au.
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    {
+      // Existing database shared with the website intake Worker (alliance-intake-recovery).
+      // Migration 0001 only ADDS crm_* tables; it never alters the existing `leads` table.
+      "binding": "DB",
+      "database_name": "alliance-intake-leads",
+      "database_id": "9fb8780a-5e90-4ac2-bed6-25f37c61471f",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "mute-scene-0a89.cloudflareaccess.com",
+    // Fill in the Application Audience (AUD) tag after creating the Access app. Empty = every request refused.
+    "ACCESS_AUD": "",
+    "ACCESS_ALLOWED_EMAILS": "info@alliancegroups.com.au"
+  }
+}
