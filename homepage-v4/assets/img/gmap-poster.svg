@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06121c"/>
+      <stop offset="1" stop-color="#0c3148"/>
+    </linearGradient>
+    <radialGradient id="v" cx="58%" cy="48%" r="55%">
+      <stop offset="0" stop-color="#104262" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#03070b" stop-opacity=".2"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <rect width="1600" height="1000" fill="url(#v)"/>
+  <!-- archival meridians -->
+  <g fill="none" stroke="#ed713c" stroke-opacity=".16" stroke-width="1">
+    <circle cx="980" cy="480" r="80"/>
+    <circle cx="980" cy="480" r="160"/>
+    <circle cx="980" cy="480" r="250"/>
+    <circle cx="980" cy="480" r="360"/>
+    <circle cx="980" cy="480" r="480"/>
+    <path d="M0 480 H1600"/>
+    <path d="M980 0 V1000"/>
+    <path d="M0 180 Q 500 220, 980 480 T 1600 820" stroke-opacity=".22"/>
+    <path d="M0 820 Q 500 700, 980 480 T 1600 200" stroke-opacity=".14"/>
+  </g>
+  <g fill="none" stroke="#efe6d4" stroke-opacity=".08" stroke-width="1">
+    <path d="M40 40 H1560 V960 H40 Z"/>
+    <path d="M56 56 H1544 V944 H56 Z"/>
+  </g>
+  <!-- pin -->
+  <g transform="translate(980 480)">
+    <circle r="38" fill="none" stroke="#ed713c" stroke-width="1.2" stroke-opacity=".7"/>
+    <circle r="8" fill="#ed713c"/>
+    <circle r="8" fill="none" stroke="#f4a574" stroke-width="1.5"/>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#efe6d4">
+    <text x="80" y="860" font-size="18" letter-spacing="4" fill="#ed713c" font-family="IBM Plex Sans Condensed, sans-serif" font-weight="600">GOOGLE MAP · BRAY PARK QLD 4500</text>
+    <text x="80" y="910" font-size="36" font-style="italic">Alliance Building &amp; Hazmat Group</text>
+  </g>
+</svg>
