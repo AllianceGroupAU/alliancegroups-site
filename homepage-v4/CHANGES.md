@@ -81,3 +81,6 @@ Desktop 1440, mobile 390 and 360: no JS errors, no horizontal overflow; finder, 
 - **CLEARED removed.** It's replaced by a pinned crew scene using the real Alliance roof-strip photo: a crew member in coveralls and a respirator on the roof, with the ute behind. The photo pushes in from dark, then "Our crew. / On your job. / Done properly." arrive line by line, followed by the CTA.
 - **Scene-to-scene dissolves on every page.** Each section's content fades and rises in as it arrives and fades out as it leaves, so the page flows like cuts in a film. Every section is fully visible once it's in place (tested on all 9 pages at 1440 and 390). Off under reduced-motion.
 - Assets `?v=20261204`.
+
+## Pass 5: the remaining pages (10 Dec 2026)
+- `converted/` holds 62 live pages rebuilt in the v4 look by `tools/v4-pages/convert_live.js`, from the live snapshot in `live-snapshot/2026-12-10/`. Each keeps its live title, description, schema, copy, FAQ and links. Each H2 becomes its own numbered scene (heading left, copy right), with a real-job photo band after scenes 3 and 7, the 24/7 emergency band, the v4 FAQ and the v4 quote form. Not live.
