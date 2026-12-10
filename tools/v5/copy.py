@@ -27,7 +27,7 @@ R = [
   '<p class="crew-p">Licensed removalists in proper PPE, working to a written plan. Sheets come off whole and wet, get wrapped on the spot, and go to a licensed facility, not your wheelie bin.</p>'),
  # proof
  ('<span class="mono kick">On the public record</span>', '<span class="mono kick">Check us out</span>'),
- ('<h2 id="proof-h">Licensed. Local. <span>On the record.</span></h2>', '<h2 id="proof-h">Don’t take our word for it. <span>Look us up.</span></h2>'),
+ ('<h2 id="proof-h">Licensed. Local. <span>On the record.</span></h2>', '<h2 id="proof-h">Don’t take our word. <span>Look us up.</span></h2>'),
  ('<small>Asbestos removal licence for bonded asbestos. Friable work goes to licensed partners.</small>',
   '<small>WorkSafe Queensland removal licence for bonded asbestos. If yours turns out to be friable, we tell you up front and bring in a licensed partner.</small>'),
  ('<small>Registered Australian business</small>', '<small>Check it on the ABN register</small>'),
@@ -79,6 +79,9 @@ R = [
   '<span class="fl">Send a photo.</span> <span class="fl fl-c">Get it in writing.</span> <span class="fl">Deal direct.</span>'),
  ("<p>Tell us what it is and where. We'll come back with a clear written quote, or call us direct and talk to the person doing the job.</p>",
   '<p>Tell us what it is and where it is. You’ll get a clear written quote, or call 0403 126 276 and talk to the people who’ll actually do the work.</p>'),
+ # polish pass, 10 Dec night: no doubled-up quote buttons; the second button calls instead
+ ('<a class="btn btn-g btn-sm" href="/intake/">Get a free quote</a>', '<a class="btn btn-g btn-sm" href="tel:0403126276">Call 0403 126 276</a>'),
+ ('<div class="cta-row"><a class="btn btn-g mag" href="/intake/">Get a free quote</a></div>', '<div class="cta-row"><a class="btn btn-g mag" href="tel:0403126276">Or call 0403 126 276</a></div>'),
 ]
 
 def apply(html):
