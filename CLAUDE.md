@@ -72,6 +72,10 @@ Checked 12 and 27 November 2026.
 - **The `G-PNHVYYPM84` tag fans out.** In a browser test of the repository pages it also sent page views to `G-RLJD9TB11M`, `G-ZPQ7KVKW3W` (two per load), `G-XYD5P3KY9B`, `G-Q0T47Q8SQH` and Merchant Center `MC-B00TT0C6Z2`, including from the intake pages. Those destinations are set in the Google tag's settings, not in code. Which properties are wanted is the owner's call.
 - No repository page asks for analytics consent.
 
+## Compliance Shield Revenue Engine (built, not deployed)
+
+Private CRM, pipeline, draft factory and document generator in `crm/`, documented in `docs/revenue-engine/`. Built and tested locally on 10 December 2026 (Worker + D1 tests, real-browser phone test). **Not deployed and nothing changed in Cloudflare.** It is designed as a separate Worker `alliance-revenue-engine` (workers.dev host, its own Access app) using the existing D1 `alliance-intake-leads` with additive `crm_*` tables. Launch steps and rollback: `docs/revenue-engine/IMPLEMENTATION_PLAN.md`. It has no email, SMS or payment binding by design.
+
 ## Known traps
 
 - **A 403 from a cloud session proves nothing about Google.** Requests for HTML pages from Claude's cloud machines get Cloudflare's "Just a moment..." challenge, while `.txt` files load. Sending a Googlebot user-agent from such a machine is not a test of Googlebot, which Cloudflare identifies by network address. To find out what Google sees, use Search Console's URL Inspection, "Test live URL".
@@ -91,3 +95,4 @@ Checked 12 and 27 November 2026.
 - 2026-11-30: Fixed seven links on six live service pages (bathroom, disposal, kitchen, rental, soil, flood-mould) that pointed to `/contact/`, which does not exist in KV and returned the 404 page. They now point to `/intake/`. Edited directly in KV `SITE`; each original is kept under `backup:20261130-contactfix:<key>`. Verified by reading the keys back: no `/contact/` links remain and each page is otherwise byte-identical to its backup. Re-checked independently on 30 November by a second session: each of the six live pages differs from its backup only by `/contact/` becoming `/intake/` (seven links in total), the backups are intact, and `/contact/` does not exist in KV.
 - 2026-11-30: Owner chose the Shield Review pay button as the first online payment; no PayPal Business account exists yet (see "Open decisions", item 2). Nothing changed on the live site.
 - 2026-11-30: Lead check. The live forms post to FormSubmit (`info@alliancegroups.com.au`, cc the Gmail fallback) and delivery works. All six FormSubmit emails in the 60 days to 30 November were tests or junk (test names, the business's own phone number). No genuine website-form enquiry arrived in that period. Checked in the info@ mailbox through the Gmail connector.
+- 2026-12-10: Read-only Cloudflare check: D1 `alliance-intake-leads` holds only the `leads` table (1 row); `alliance-dashboard` is a static-asset Worker. Built the Compliance Shield Revenue Engine in `crm/` on branch `feature/compliance-shield-revenue-engine` (see section above). Nothing deployed; no Cloudflare, KV or public-site changes.
