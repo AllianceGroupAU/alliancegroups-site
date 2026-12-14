@@ -1,0 +1,24 @@
+// Deploys the public site from this repository (pages in kv-snapshot/site/).
+// Default target is a STAGING Worker on workers.dev, which does not touch alliancegroups.com.au.
+//   npx wrangler deploy -c wrangler.site.jsonc                  -> alliance-main-site-staging
+//   npx wrangler deploy -c wrangler.site.jsonc --env production -> alliance-main-site (LIVE; owner approval only)
+{
+  "name": "alliance-main-site-staging",
+  "main": "deploy/site-worker.js",
+  "compatibility_date": "2026-09-26",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./kv-snapshot/site",
+    "binding": "STATIC",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+  "env": {
+    "production": {
+      "name": "alliance-main-site",
+      "workers_dev": false,
+      "send_email": [{ "name": "EMAIL", "destination_address": "info@alliancegroups.com.au" }]
+    }
+  }
+}
