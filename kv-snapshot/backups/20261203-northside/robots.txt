@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /p0sg/
+
+Sitemap: https://alliancegroups.com.au/sitemap.xml

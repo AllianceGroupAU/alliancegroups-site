@@ -2,7 +2,7 @@
 
 ## Source of truth
 - **Read `CLAUDE.md` first.** It records the current state of the site, the open decisions and the pending work, and it is the file to update when any of that changes.
-- The public website is served by the Cloudflare Worker `alliance-main-site` from a KV namespace. **Those live pages are not in this repository**, so no change merged here alters the public website.
+- The public website is served by the Cloudflare Worker `alliance-main-site` from a KV namespace. A verified copy of those live pages is in `kv-snapshot/` (backup only, refresh with `scripts/export-live-kv.py`). No change merged here alters the public website.
 - `live-site/` is a snapshot of the published site captured 17 October 2026 and edited since. It is not deployed. Do not present an edit there as a change to the live website.
 - The older root-level `index.html`, `css/`, `js/`, `intake/`, and `worker.js` belong to a separate rebuild that is NOT serving `alliancegroups.com.au` either.
 - Never re-capture `live-site/` over bot edits without explicit instruction and backup.
