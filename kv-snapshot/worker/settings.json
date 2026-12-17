@@ -1,0 +1,19 @@
+{
+ "bindings": [
+  {
+   "destination_address": "info@alliancegroups.com.au",
+   "name": "EMAIL",
+   "type": "send_email"
+  },
+  {
+   "name": "SITE",
+   "namespace_id": "f67b9ccc95814469a372b4d68c0eaa30",
+   "type": "kv_namespace"
+  }
+ ],
+ "compatibility_date": "2026-09-26",
+ "compatibility_flags": [],
+ "placement": {},
+ "observability": null,
+ "usage_model": "standard"
+}
