@@ -1,0 +1,111 @@
+name: Site - verify and deploy (repo to Cloudflare)
+
+# Serves alliancegroups.com.au from kv-snapshot/site in this repository (see deploy/README.md).
+#
+# SAFE BY DEFAULT. Nothing here deploys on push or merge:
+#   - pull_request / workflow_dispatch always run `verify` (local only, writes nothing to Cloudflare).
+#   - `drift` (dispatch only) reads live Cloudflare and fails if live differs from the repo.
+#   - `deploy` runs only when ALL of these hold: manual dispatch, repo variable SITE_DEPLOY_ENABLED=true,
+#     the typed confirmation matches, `verify` and `drift` passed, and the GitHub environment
+#     (site-staging / site-production) approves. Production needs a required reviewer on that environment.
+
+on:
+  pull_request:
+    paths:
+      - "kv-snapshot/**"
+      - "deploy/**"
+      - "wrangler.site.jsonc"
+      - "scripts/ci/**"
+      - "scripts/verify-live-matches-repo.py"
+      - ".github/workflows/deploy-site.yml"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Where to deploy. staging = alliance-main-site-staging (workers.dev). production = the LIVE site."
+        required: true
+        default: "staging"
+        type: choice
+        options:
+          - staging
+          - production
+      confirm:
+        description: "Type DEPLOY (staging) or DEPLOY LIVE (production) to proceed. Anything else only runs the checks."
+        required: false
+        default: "NO"
+        type: string
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "22.x"
+
+jobs:
+  verify:
+    name: verify (local, read-only)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2, same pin as deploy-cloudflare.yml
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: Bundle both targets (no upload)
+        run: |
+          npx --yes wrangler@4 deploy -c wrangler.site.jsonc --env="" --dry-run --outdir "$RUNNER_TEMP/dry-staging"
+          npx --yes wrangler@4 deploy -c wrangler.site.jsonc --env production --dry-run --outdir "$RUNNER_TEMP/dry-production"
+      - name: Served output matches the Worker that serves KV today
+        run: bash scripts/ci/equivalence-test.sh
+
+  drift:
+    name: drift (reads live Cloudflare, read-only)
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Live KV and Worker must equal the repo
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_READ_TOKEN }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::CLOUDFLARE_READ_TOKEN is not set (Workers KV Storage Read + Workers Scripts Read). Cannot confirm live matches the repo, so deploy is blocked."
+            exit 1
+          fi
+          python3 -I scripts/verify-live-matches-repo.py
+
+  deploy:
+    name: deploy (${{ inputs.target }})
+    needs: [verify, drift]
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      vars.SITE_DEPLOY_ENABLED == 'true' &&
+      ((inputs.target == 'staging' && inputs.confirm == 'DEPLOY') ||
+       (inputs.target == 'production' && inputs.confirm == 'DEPLOY LIVE'))
+    runs-on: ubuntu-latest
+    environment:
+      name: site-${{ inputs.target }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+      - name: Record rollback point (current deployment of the target Worker)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          NAME=$([ "${{ inputs.target }}" = "production" ] && echo alliance-main-site || echo alliance-main-site-staging)
+          npx --yes wrangler@4 deployments list --name "$NAME" || echo "No previous deployment of $NAME."
+      - name: Deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_DEPLOY_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ "${{ inputs.target }}" = "production" ]; then
+            npx --yes wrangler@4 deploy -c wrangler.site.jsonc --env production
+          else
+            npx --yes wrangler@4 deploy -c wrangler.site.jsonc --env=""
+          fi
