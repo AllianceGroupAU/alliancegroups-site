@@ -114,9 +114,6 @@ EMG_CSS = ('<style id="v5-emg">.hcall.btn-emg{display:inline-flex;align-items:ce
 def fixes(html):
     n = 0
     if 'hcall btn-emg' in html and 'id="v5-emg"' not in html: html = html.replace('</head>', EMG_CSS + '\n</head>', 1); n += 1
-    # converted pages' hero still said 8 reviews; the homepage and every other line say 9
-    R8 = '<span class="stars" aria-hidden="true">★★★★★</span> 8 Google reviews</a>'
-    if R8 in html: html = html.replace(R8, R8.replace(' 8 Google', ' 9 Google'), 1); n += 1
     if FOOT_BAD in html: html = html.replace(FOOT_BAD, FOOT_OK, 1); n += 1
     if GMAP_BAD in html: html = html.replace(GMAP_BAD, GMAP_OK, 1); n += 1
     return html, n
